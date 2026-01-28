@@ -1,0 +1,29 @@
+.sidebar {
+  width: 250px;
+  background: #fbfbfb;
+  border-right: 1px solid #e6e6e6;
+  padding: 18px 16px;
+}
+
+.logo {
+  color: #00b386;
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.sidebar li {
+  padding: 10px 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.sidebar li:hover {
+  background: #f0f0f0;
+}
+
+.sidebar li.active {
+  background: #e8f7f3;
+  color: #00b386;
+  font-weight: 600;
+}
